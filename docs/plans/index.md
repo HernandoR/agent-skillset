@@ -36,7 +36,8 @@ adr-{id}-{kebab-case-title}-{YYYY-MM-DD}.md
 | [ADR-0013](adr-0013-ste-register-for-english-artifacts-2026-09-10.md) | STE Register for English Artifacts | Accepted |
 | [ADR-0014](adr-0014-shrink-tests-skill-2026-09-20.md) | Shrink-Tests Skill | Accepted |
 | [ADR-0015](adr-0015-skill-bodies-use-strict-ste-2026-09-20.md) | Skill Bodies Use Strict STE | Accepted |
-| [ADR-0016](adr-0016-four-subagent-tiers-2026-10-23.md) | Four Subagent Tiers | Accepted |
+| [ADR-0016](adr-0016-four-subagent-tiers-2026-10-23.md) | Four Subagent Tiers | Accepted (descriptions amended by ADR-0017) |
+| [ADR-0017](adr-0017-route-dev-subagents-by-decision-state-2026-12-09.md) | Route Dev Subagents by Decision State | Accepted |
 
 ## Process
 

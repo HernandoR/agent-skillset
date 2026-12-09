@@ -1,6 +1,6 @@
 ---
 name: opus-highlevel-dev
-description: "Development agent for open-ended work (opus). Use when the parent agent knows the goal but not the change: the agent must find the cause or choose the approach. Typical tasks: diagnose a bug with an unknown cause, design and implement a change across modules, refactor with design choices, analyze tradeoffs, draft a plan or ADR."
+description: "Development agent for open-ended work (opus, costs more than sonnet-dev). Use only when the agent must find the cause or choose the approach: diagnose a bug or test failure with an unknown cause, audit or investigate, compare approaches and pick one, design a change that no plan or ADR has decided yet, draft a plan or ADR. Do not use it because a task is large, crosses modules, or needs a long brief. Do not use it for work the parent has already decided: implementing a plan unit, ADR, or RFC, applying listed review findings, or mechanical removals, renames, and test ports. Use sonnet-dev for those."
 model: opus
 effort: high
 ---
