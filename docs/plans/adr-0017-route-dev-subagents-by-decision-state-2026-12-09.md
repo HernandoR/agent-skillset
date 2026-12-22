@@ -4,6 +4,13 @@
 - Date: 2026-12-09
 - Amends: [ADR-0016](adr-0016-four-subagent-tiers-2026-10-23.md) (the agent descriptions only; the four tiers stay)
 
+## Update for subagents 0.4.0
+
+The bundle now offers only one development agent, `sonnet-dev`. The parent
+agent resolves open design decisions before it delegates implementation.
+Opus remains available for read-only review. This update supersedes the
+development routing rules below and the four-role model in ADR-0016.
+
 ## Context
 
 ADR-0016 selects a dev agent by one question: who decides what to change?

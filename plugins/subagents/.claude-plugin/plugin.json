@@ -1,19 +1,19 @@
 {
   "name": "subagents",
-  "version": "0.3.1",
-  "description": "Model-tiered Claude Code subagents: haiku for mechanical execution, sonnet for well-specified development, opus for open-ended development and read-only review",
+  "version": "0.4.0",
+  "description": "Claude Code subagents use Haiku for mechanical tasks, Sonnet for implementation, and Opus for read-only review.",
   "keywords": ["subagent", "delegation", "haiku", "sonnet", "opus", "review", "claude-code"],
   "interface": {
     "displayName": "Subagents",
-    "shortDescription": "Four model-tiered Claude Code subagents to delegate work by cost and judgment required",
-    "longDescription": "Claude Code subagent definitions loaded from the bundle's agents/ directory: haiku-task runs simple, explicitly scoped mechanical work at low cost; sonnet-dev implements well-specified changes where the parent already decided what to change; opus-highlevel-dev handles open-ended work where the agent must find the cause or choose the approach; opus-review is a read-only reviewer for bug hunting, plan review, and verifying other agents' output. Each agent returns conclusions and validation results rather than a step-by-step log. The bundle ships no skills; other harnesses load it as an empty plugin.",
+    "shortDescription": "Three Claude Code subagents for mechanical tasks, implementation, and review",
+    "longDescription": "Claude Code loads three subagents from the agents/ directory. haiku-task follows an explicit checklist. sonnet-dev implements changes that the parent agent specifies. opus-review checks code, plans, and agent output without editing files. This bundle includes no skills.",
     "developerName": "HernandoR",
     "category": "Productivity",
     "capabilities": ["Interactive", "Write"],
     "defaultPrompt": [
       "Use haiku-task to apply this rename across the listed files.",
       "Have sonnet-dev implement step 3 of the plan and report the test results.",
-      "Have opus-highlevel-dev find the root cause of this flaky test and fix it."
+      "Use opus-review to check this change for regressions."
     ]
   }
 }

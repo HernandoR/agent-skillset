@@ -1,6 +1,6 @@
 {
   "name": "agent-skillset",
-  "version": "0.16.1",
+  "version": "0.17.0",
   "description": "Reusable agent skills for engineering workflows — loadable by Claude Code, Codex, and Pi",
   "keywords": [
     "pi-package",
