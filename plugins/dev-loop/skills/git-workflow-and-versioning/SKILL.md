@@ -39,7 +39,8 @@ chore/<short-name>
 refactor/<short-name>
 ```
 
-Use worktrees for parallel or risky branches.
+Use worktrees for parallel or risky branches. Create them with Worktrunk (`wt`).
+See `using-git-worktrees`.
 
 ## Commit Messages
 

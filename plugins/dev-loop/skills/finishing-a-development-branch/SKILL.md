@@ -53,6 +53,10 @@ Do not discard work without exact confirmation from the user.
 - Keep as-is: preserve branch and worktree.
 - Discard: require typed confirmation and list what will be removed.
 
+If the branch has a worktree, use `wt remove <branch>` for cleanup. Never use raw
+`git worktree remove`. `wt remove` also deletes a branch that is
+merged into the default branch. For a different base, see `using-git-worktrees`.
+
 ## Common Mistakes
 
 - Offering merge or PR options while verification is failing.

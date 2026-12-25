@@ -38,6 +38,7 @@ adr-{id}-{kebab-case-title}-{YYYY-MM-DD}.md
 | [ADR-0015](adr-0015-skill-bodies-use-strict-ste-2026-09-20.md) | Skill Bodies Use Strict STE | Accepted |
 | [ADR-0016](adr-0016-four-subagent-tiers-2026-10-23.md) | Four Subagent Tiers | Accepted (descriptions amended by ADR-0017) |
 | [ADR-0017](adr-0017-route-dev-subagents-by-decision-state-2026-12-09.md) | Route Dev Subagents by Decision State | Accepted |
+| [ADR-0018](adr-0018-worktrunk-and-underscore-helper-rules-2026-12-25.md) | Worktrunk and Underscore-Helper Rules in dev-loop | Accepted |
 
 ## Process
 
