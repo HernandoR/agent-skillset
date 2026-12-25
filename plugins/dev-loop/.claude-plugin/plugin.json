@@ -1,6 +1,6 @@
 {
   "name": "dev-loop",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "description": "Git workflow, versioning, worktrees, Justfile recipes, TDD, test shrinking, and best practices",
   "keywords": ["git", "worktree", "tdd", "tests", "just", "verification"],
   "skills": "./skills",

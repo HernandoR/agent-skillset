@@ -1,6 +1,6 @@
 ---
 name: development-best-practices
-description: Use when starting or organizing development work that may involve design decisions, external APIs, typed public surfaces, Python tooling, repeatable commands, verification, or commits.
+description: Use when writing or changing code, or when starting or organizing development work that may involve design decisions, external APIs, typed public surfaces, Python tooling, repeatable commands, verification, or commits.
 ---
 
 # Development Best Practices
@@ -24,6 +24,20 @@ problem.
 - Verify each logical step before committing it.
 - Commit small, reviewed increments instead of batching unrelated work.
 
+## Leading-Underscore Helpers
+
+A leading-underscore function is usually a method that does not have a class yet.
+
+Count the module-level `_helper()` functions before you add one. If the module
+already has more than two, ask this question first: do these functions, and the
+state that they pass to each other as arguments, belong in a class? If the
+answer is yes, make the functions methods of a class that owns that state.
+
+This rule is not a ban. A stateless one-line function, such as a formatter or a
+predicate, can stay private. The trigger is a cluster of functions that pass the
+same parameters to each other. Those parameters are the state that a constructor
+would hold.
+
 ## Focused Skills
 
 - `adr-driven-development`: use to propose a design (RFC phase) or record a settled decision (ADR phase).
@@ -43,6 +57,7 @@ problem.
 ## Common Mistakes
 
 - Loading this umbrella skill and skipping the focused skill.
+- Adding one more `_helper()` to a cluster that passes the same state around.
 - Treating "best practice" as vague advice instead of concrete gates.
 - Committing work without naming the verification that supports the commit.
 
