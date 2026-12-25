@@ -24,13 +24,16 @@ Use Worktrunk (`wt`) for all worktree operations. Never use raw `git worktree`.
 If `wt` is not installed, stop. Ask the user to install Worktrunk. Do not use
 `git worktree` as a fallback.
 
+On Windows, `wt` can be the Windows Terminal command. If it is, use `git-wt`.
+
 ## Worktree Location
 
 `wt` calculates the path from the user's `worktree-path` template. Do not select
 a directory yourself. Do not ask the user for one.
 
-If a repo instruction names a worktree directory, add `--path <path>` to the
-create command.
+If a repo instruction names a worktree directory, add
+`--path <directory>/<branch>` to the create command. `--path` is the path of the
+worktree itself, not of its parent directory.
 
 If the new worktree is inside the repo, make sure that git ignores its
 directory:
@@ -57,8 +60,8 @@ change.
 
 3. Go to the path that `wt` prints. `wt` cannot change the directory of a shell
    that has no Worktrunk shell integration. Agent shells frequently have none.
-4. Run project setup. Prefer existing `just` recipes such
-   as `just install`; otherwise detect the project toolchain.
+4. Run project setup. Prefer existing `just` recipes such as `just install`.
+   If there are none, detect the project toolchain.
 5. Run a baseline verification command before editing. Prefer `just ci`,
    `just test`, or the narrow project test command.
 6. If the baseline fails, report the failure and ask whether to investigate or
@@ -76,7 +79,12 @@ change.
 ## Removal
 
 `wt remove <branch>` removes the worktree. It also deletes the branch if the
-branch is merged. To keep the branch, add `--no-delete-branch`.
+branch is merged into the default branch. To keep the branch, add
+`--no-delete-branch`.
+
+If the branch is merged into a different base, `wt remove` keeps the branch. Make
+sure that the merge is complete. Then delete the branch with `git branch -d`
+from a checkout of that base.
 
 Do not add `--force` or `--force-delete` without confirmation from the user.
 `--force` deletes uncommitted changes. `--force-delete` deletes an unmerged

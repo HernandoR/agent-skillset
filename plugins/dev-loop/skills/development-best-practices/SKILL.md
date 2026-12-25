@@ -14,8 +14,8 @@ problem.
 ## Baseline Checklist
 
 - Resolve design uncertainty before editing behavior.
-- Draft an RFC for proposals that need discussion; create an ADR once a
-  decision is settled.
+- Draft an RFC for proposals that need discussion.
+- Create an ADR once a decision is settled.
 - Use Context7 through a subagent when an external API is unknown or lacks a
   local example.
 - Treat public interfaces as typed contracts.

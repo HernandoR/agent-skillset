@@ -54,8 +54,8 @@ Do not discard work without exact confirmation from the user.
 - Discard: require typed confirmation and list what will be removed.
 
 If the branch has a worktree, use `wt remove <branch>` for cleanup. Never use raw
-`git worktree remove`. `wt remove` also deletes a merged branch. See
-`using-git-worktrees` for its options.
+`git worktree remove`. `wt remove` also deletes a branch that is
+merged into the default branch. For a different base, see `using-git-worktrees`.
 
 ## Common Mistakes
 
